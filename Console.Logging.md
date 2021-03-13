@@ -1,4 +1,4 @@
-# Console.Log-ing
+# Console.Logging
 
 ***
 
