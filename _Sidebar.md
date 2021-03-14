@@ -1,4 +1,6 @@
-# [Ugly Documentation](https://github.com/JavascriptLearner815/custom-programming-language/wiki)
+# Ugly Documentation
+
+***
 
 > ## [Home](https://github.com/JavascriptLearner815/custom-programming-language/wiki)
 
