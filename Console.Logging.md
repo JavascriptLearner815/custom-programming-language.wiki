@@ -284,7 +284,7 @@ At line start:
 
 At line end:
 
-- No quotes or one-infinity quotes on only one side surrounding desired text to log
+- No quotes or 1 to infinity quotes on only one side surrounding desired text to log
 - `'` instead of `"` for quotes anywhere
 
 Optionally at the very, very line end:
